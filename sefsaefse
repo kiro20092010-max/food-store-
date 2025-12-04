@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A&J Food Mart</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1588854337221-4fd90246e1c5') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 36px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px black;
+        }
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+        .btn {
+            padding: 12px 20px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 20px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>A&J Food Mart Convenience Store</header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#delivery">Food Delivery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">Your Neighborhood Convenience Store</div>
+
+    <section class="section" id="products">
+        <h2>Popular Items</h2>
+        <div class="product-grid">
+            <div class="card">Snacks</div>
+            <div class="card">Drinks</div>
+            <div class="card">Groceries</div>
+            <div class="card">Ice Cream</div>
+        </div>
+    </section>
+
+    <section class="section" id="delivery">
+        <h2>Order Food Delivery</h2>
+        <p>Get fresh meals, snacks, and drinks delivered straight to your door.</p>
+        <a class="btn" href="#">Start Order</a>
+    </section>
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>123 Main Street, Palm Harbor, FL</p>
+        <p>Phone: (727) 555-1234</p>
+        <p>Open 24 Hours</p>
+    </section>
+
+    <footer>
+        © 2025 A&J Food Mart, All Rights Reserved
+    </footer>
+</body>
+</html>
